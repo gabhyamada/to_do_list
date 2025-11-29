@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Tarefas</title>
+
+    <!-- Link do CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Lista de Tarefas</h1>
+
+    <div class="new-task">
+        <input type="text" id="taskInput" placeholder="Digite uma tarefa">
+
+        <select id="categorySelect">
+            <option value="Estudo">Estudo</option>
+            <option value="Trabalho">Trabalho</option>
+            <option value="Pessoal">Pessoal</option>
+        </select>
+
+        <button id="addBtn">Adicionar</button>
+    </div>
+
+    <div class="filter-area">
+        <label>Filtrar:</label>
+        <select id="filterCategory">
+            <option value="all">Todas</option>
+            <option value="Estudo">Estudo</option>
+            <option value="Trabalho">Trabalho</option>
+            <option value="Pessoal">Pessoal</option>
+        </select>
+    </div>
+
+    <ul id="todoList"></ul>
+
+    <div class="meta">
+        <span id="remaining">0 tarefas</span>
+        <button id="clearCompleted">Limpar concluídas</button>
+    </div>
+</div>
+
+<!-- Link do JS -->
+<script src="script.js"></script>
+</body>
+</html>

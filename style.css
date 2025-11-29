@@ -1,0 +1,115 @@
+:root {
+    --bg:#f4f7fb;
+    --card:#ffffff;
+    --muted:#6b7280;
+    --accent:#0ea5a4;
+    --danger:#ef4444;
+    --border:#e6edf3;
+}
+
+body{
+    background: var(--bg);
+    font-family: Arial, sans-serif;
+}
+
+.container{
+    max-width: 600px;
+    background: var(--card);
+    margin: 40px auto;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 16px rgba(0,0,0,.05);
+}
+
+h1{
+    text-align: center;
+}
+
+/* Área de cadastro */
+.new-task{
+    display: flex;
+    gap: 8px;
+}
+
+.new-task input,
+.new-task select{
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+}
+
+.new-task button{
+    background: var(--accent);
+    color: #fff;
+    border:none;
+    padding: 10px 15px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.new-task button:hover{
+    opacity: 0.9;
+}
+
+/* Filtro */
+.filter-area{
+    margin: 15px 0;
+    display: flex;
+    gap: 8px;
+}
+
+/* Lista */
+ul{
+    list-style: none;
+    padding: 0;
+}
+
+li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    border:1px solid var(--border);
+}
+
+.left{
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+small{
+    background: rgba(14,165,164,.12);
+    color: var(--accent);
+    padding: 2px 6px;
+    border-radius: 6px;
+}
+
+.done{
+    text-decoration: line-through;
+    color: var(--muted);
+}
+
+/* Botões */
+.controls button{
+    background:#fff;
+    border: 1px solid var(--border);
+    padding:4px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.controls .delete{
+    border-color: var(--danger);
+    color: var(--danger);
+}
+
+/* Rodapé */
+.meta{
+    display:flex;
+    justify-content: space-between;
+    margin-top: 12px;
+}
